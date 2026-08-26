@@ -1,10 +1,14 @@
-## Hi there 👋
+## Hey, NullPointer here.
 
-<!--
-**nullpointer-hq/nullpointer-hq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I code and fix production-grade infrastructure, which concretely means 
+optimisation (memory leaks, latency and so on), bugs whether logic or runtime errors, then security verification/hardening
 
-Here are some ideas to get you started:
+100% nullpointer-free scripts (probably).
 
+I don't claim stuff without having proof, so take a look at my pinned repos.
+
+
+hire.nullpointer@proton.me
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
